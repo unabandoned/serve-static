@@ -13,7 +13,7 @@
  * @private
  */
 
-var encodeUrl = require('encodeurl')
+var { encodeUrl } = require('encodeurl')
 var escapeHtml = require('escape-html')
 var parseUrl = require('parseurl')
 var resolve = require('path').resolve

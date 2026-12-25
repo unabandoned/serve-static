@@ -1,9 +1,7 @@
-# serve-static
+# @unabandoned/serve-static
 
-[![NPM Version][npm-version-image]][npm-url]
-[![NPM Downloads][npm-downloads-image]][npm-url]
-[![CI][github-actions-ci-image]][github-actions-ci-url]
-[![Test Coverage][coveralls-image]][coveralls-url]
+A maintained fork of [serve-static](https://github.com/expressjs/serve-static).
+It needs Node.js 22.12 or later.
 
 ## Install
 
@@ -12,13 +10,13 @@ This is a [Node.js](https://nodejs.org/en/) module available through the
 [`npm install` command](https://docs.npmjs.com/getting-started/installing-npm-packages-locally):
 
 ```sh
-$ npm install serve-static
+$ npm install @unabandoned/serve-static
 ```
 
 ## API
 
 ```js
-const serveStatic = require('serve-static')
+const serveStatic = require('@unabandoned/serve-static')
 ```
 
 ### serveStatic(root, options)
@@ -134,7 +132,7 @@ the arguments are:
 ```js
 const finalhandler = require('finalhandler')
 const http = require('http')
-const serveStatic = require('serve-static')
+const serveStatic = require('@unabandoned/serve-static')
 
 // Serve up public/ftp folder
 const serve = serveStatic('public/ftp', { index: ['index.html', 'index.htm'] })
@@ -154,7 +152,7 @@ server.listen(3000)
 const contentDisposition = require('content-disposition')
 const finalhandler = require('finalhandler')
 const http = require('http')
-const serveStatic = require('serve-static')
+const serveStatic = require('@unabandoned/serve-static')
 
 // Serve up public/ftp folder
 const serve = serveStatic('public/ftp', {
@@ -184,7 +182,7 @@ This is a simple example of using Express.
 
 ```js
 const express = require('express')
-const serveStatic = require('serve-static')
+const serveStatic = require('@unabandoned/serve-static')
 
 const app = express()
 
@@ -201,7 +199,7 @@ as a fallback.
 ```js
 const express = require('express')
 const path = require('path')
-const serveStatic = require('serve-static')
+const serveStatic = require('@unabandoned/serve-static')
 
 const app = express()
 
@@ -219,7 +217,7 @@ is for 1 day.
 ```js
 const express = require('express')
 const path = require('path')
-const serveStatic = require('serve-static')
+const serveStatic = require('@unabandoned/serve-static')
 
 const app = express()
 
@@ -242,12 +240,3 @@ function setCustomCacheControl (res, file) {
 
 [MIT](LICENSE)
 
-[coveralls-image]: https://badgen.net/coveralls/c/github/expressjs/serve-static/master
-[coveralls-url]: https://coveralls.io/r/expressjs/serve-static?branch=master
-[github-actions-ci-image]: https://badgen.net/github/checks/expressjs/serve-static/master?label=linux
-[github-actions-ci-url]: https://github.com/expressjs/serve-static/actions/workflows/ci.yml
-[node-image]: https://badgen.net/npm/node/serve-static
-[node-url]: https://nodejs.org/en/download/
-[npm-downloads-image]: https://badgen.net/npm/dm/serve-static
-[npm-url]: https://npmjs.org/package/serve-static
-[npm-version-image]: https://badgen.net/npm/v/serve-static

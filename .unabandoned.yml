@@ -1,0 +1,28 @@
+schema: 1
+
+package: "@unabandoned/serve-static"
+
+upstream:
+  repo: expressjs/serve-static
+  reason: "no npm release since 2.2.1 in December 2025, while its encodeurl dependency moved to 3.0"
+
+summary: >-
+  Middleware that serves static files from a directory, with range, caching and
+  directory-redirect handling.
+
+why-forked: >-
+  @unabandoned/grunt-contrib-connect serves files with it, and upstream had
+  gone a year without a release with encodeurl a major behind. The upstream
+  repository still receives commits, so if it resumes releasing, moving back
+  is an option. The fork moves to encodeurl 3, which is an ES module and needs
+  Node 22.12 or later, and runs its tests on node:test.
+
+used-by:
+  - consumer: "@unabandoned/grunt-contrib-connect"
+    purpose: >-
+      serves the files behind the connect task, which CyberChef's build uses
+      to host the production build for its browser tests
+
+status: active
+
+tags: [http, middleware, static, express]
